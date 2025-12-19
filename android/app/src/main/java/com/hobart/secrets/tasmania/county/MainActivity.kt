@@ -1,4 +1,4 @@
-package com.hobartsecretstasmaniacounty
+package com.hobart.secrets.tasmania.county
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
