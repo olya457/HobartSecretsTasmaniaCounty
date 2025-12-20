@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.hobart.secrets.tasmania.county"
+    namespace "com.hobartsosecretstounlock"
     defaultConfig {
-        applicationId "com.hobart.secrets.tasmania.county"
+        applicationId "com.hobartsosecretstounlock"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

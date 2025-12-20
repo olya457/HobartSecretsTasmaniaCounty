@@ -1,4 +1,4 @@
-package com.hobart.secrets.tasmania.county
+package com.hobartsosecretstounlock
 
 import android.app.Application
 import com.facebook.react.PackageList
